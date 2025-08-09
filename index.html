@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberte-se do Vício em Pornografia - Método Moçambicano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Pureza<span>Moçambicana</span></div>
+            <div class="timer" id="countdown">Termina em: 23:59:59</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Descubra o Método Moçambicano que já Libertou Centenas do Vício em Pornografia</h1>
+            <p>Responda este rápido questionário para receber um plano 100% personalizado para sua libertação</p>
+            <button id="startQuiz" class="btn">INICIAR QUESTIONÁRIO AGORA →</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="quiz-container" id="quizContainer" style="display: none;">
+            <!-- Passo 1 -->
+            <div class="quiz-step active" id="step1">
+                <div class="question-number">Pergunta 1 de 5</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 20%;"></div>
+                </div>
+                <h2 class="quiz-question">Quantos anos você tem?</h2>
+                <button class="btn btn-option" data-next="step2">Menos de 18 anos</button>
+                <button class="btn btn-option" data-next="step2">18 a 25 anos</button>
+                <button class="btn btn-option" data-next="step2">26 a 35 anos</button>
+                <button class="btn btn-option" data-next="step2">36 a 45 anos</button>
+                <button class="btn btn-option" data-next="step2">Mais de 45 anos</button>
+            </div>
+
+            <!-- Passo 2 -->
+            <div class="quiz-step" id="step2">
+                <div class="question-number">Pergunta 2 de 5</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 40%;"></div>
+                </div>
+                <h2 class="quiz-question">Há quanto tempo você luta contra esse vício?</h2>
+                <button class="btn btn-option" data-next="step3">Menos de 6 meses</button>
+                <button class="btn btn-option" data-next="step3">6 meses a 1 ano</button>
+                <button class="btn btn-option" data-next="step3">1 a 3 anos</button>
+                <button class="btn btn-option" data-next="step3">3 a 5 anos</button>
+                <button class="btn btn-option" data-next="step3">Mais de 5 anos</button>
+            </div>
+
+            <!-- Passo 3 -->
+            <div class="quiz-step" id="step3">
+                <div class="question-number">Pergunta 3 de 5</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+                <h2 class="quiz-question">Qual desses problemas você mais enfrenta por causa da pornografia?</h2>
+                <button class="btn btn-option" data-next="step4">Culpa e vergonha constantes</button>
+                <button class="btn btn-option" data-next="step4">Problemas no relacionamento</button>
+                <button class="btn btn-option" data-next="step4">Dificuldade espiritual/religiosa</button>
+                <button class="btn btn-option" data-next="step4">Perda de produtividade no trabalho</button>
+                <button class="btn btn-option" data-next="step4">Todos os anteriores</button>
+            </div>
+
+            <!-- Passo 4 -->
+            <div class="quiz-step" id="step4">
+                <div class="question-number">Pergunta 4 de 5</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 80%;"></div>
+                </div>
+                <h2 class="quiz-question">Qual sua maior motivação para mudar?</h2>
+                <button class="btn btn-option" data-next="step5">Minha fé/religião</button>
+                <button class="btn btn-option" data-next="step5">Minha família/relacionamento</button>
+                <button class="btn btn-option" data-next="step5">Minha saúde mental</button>
+                <button class="btn btn-option" data-next="step5">Minha produtividade/carreira</button>
+                <button class="btn btn-option" data-next="step5">Minha autoestima</button>
+            </div>
+
+            <!-- Passo 5 -->
+            <div class="quiz-step" id="step5">
+                <div class="question-number">Pergunta 5 de 5</div>
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 100%;"></div>
+                </div>
+                <h2 class="quiz-question">Como você prefere receber orientação espiritual?</h2>
+                <button class="btn btn-option" data-next="result">Cristianismo (Bíblia)</button>
+                <button class="btn btn-option" data-next="result">Islâmica (Alcorão)</button>
+                <button class="btn btn-option" data-next="result">Abordagem espiritual geral</button>
+                <button class="btn btn-option" data-next="result">Sem abordagem religiosa</button>
+                <button class="btn btn-option" data-next="result">Não tenho preferência</button>
+            </div>
+        </div>
+
+        <!-- Resultado Personalizado -->
+        <div class="result-section" id="resultSection">
+            <h2>Seu Plano de Libertação Personalizado</h2>
+            <p>Com base nas suas respostas, preparamos um método especialmente para você!</p>
+            
+            <div class="personalized-plan" id="personalizedPlan">
+                <!-- Gerado pelo JavaScript -->
+            </div>
+            
+            <p>O investimento para sua libertação é <strong>menos de 250 MT</strong> - uma pequena fração do valor que este vício já te custou.</p>
+            
+            <button id="seeOfferBtn" class="btn">QUERO MEU PLANO DE LIBERTAÇÃO →</button>
+        </div>
+    </div>
+
+    <!-- Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Veja o que dizem quem já usou:</h2>
+            
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Depois de 7 anos tentando parar sozinho, em 3 semanas com o método Pureza Moçambicana consegui minha libertação. Minha esposa e filhos notaram a diferença!"</p>
+                <p class="testimonial-author">- Eduardo, 34 anos, Maputo</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Como muçulmana, sentia que estava a trair meus valores. Hoje, graças a este método, vivo em paz com minha fé e comigo mesma."</p>
+                <p class="testimonial-author">- Fatima, 28 anos, Nampula</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <p class="testimonial-text">"O valor que paguei foi insignificante comparado à liberdade que conquistei. Finalmente me sinto no controle da minha vida."</p>
+                <p class="testimonial-author">- Jorge, 41 anos, Beira</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta Especial -->
+    <section class="offer" id="offerSection" style="display: none;">
+        <div class="container">
+            <h2>Sua Oferta Exclusiva</h2>
+            <p>Este é o primeiro passo para recuperar sua vida!</p>
+            
+            <div class="price-box">
+                <h3>PACOTE COMPLETO PUREZA MOÇAMBICANA</h3>
+                <p class="investment">Investimento: <strong>Menos de 250 MT</strong></p>
+                
+                <ul class="bonus-list">
+                    <li>Guia personalizado para sua situação específica</li>
+                    <li>Técnicas moçambicanas de autocontrole</li>
+                    <li>Orientação espiritual conforme sua preferência</li>
+                    <li>Acesso à comunidade secreta de apoio</li>
+                    <li>Exercícios diários para mudança de hábitos</li>
+                    <li>Estratégias para lidar com recaídas</li>
+                    <li>Bônus: Meditações guiadas para purificação</li>
+                </ul>
+                
+                <a href="https://venduspay.com/checkout.html?id=3365" class="btn">LIBERTE-SE AGORA MESMO →</a>
+                
+                <p style="margin-top: 20px; font-size: 0.9rem;">
+                    <img src="https://cdn-icons-png.flaticon.com/512/179/179386.png" width="20" style="vertical-align: middle;"> 
+                    Garantia de 7 dias - Devolução total se não estiver satisfeito
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2023 Pureza Moçambicana - Todos os direitos reservados</p>
+            <p style="margin-top: 10px; font-size: 0.8rem; opacity: 0.8;">
+                Este produto não substitui acompanhamento médico ou psicológico profissional. Resultados individuais podem variar.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

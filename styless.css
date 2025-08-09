@@ -1,0 +1,329 @@
+:root {
+    --primary: #1a237e;
+    --secondary: #d32f2f;
+    --accent: #0288d1;
+    --light: #f5f5f5;
+    --dark: #212121;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary), #283593);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ffeb3b;
+}
+
+.timer {
+    background-color: var(--secondary);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    margin-top: 60px;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(211,47,47,0.4);
+    margin: 10px 5px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(211,47,47,0.6);
+}
+
+.btn-option {
+    background-color: rgba(255,255,255,0.1);
+    border: 2px solid white;
+    width: 100%;
+    max-width: 400px;
+    margin: 8px auto;
+    padding: 12px 20px;
+    text-align: left;
+    border-radius: 8px;
+    position: relative;
+}
+
+.btn-option::after {
+    content: '→';
+    position: absolute;
+    right: 15px;
+    opacity: 0;
+    transition: all 0.3s;
+}
+
+.btn-option:hover::after {
+    opacity: 1;
+    right: 10px;
+}
+
+.quiz-container {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.quiz-step {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.quiz-step.active {
+    display: block;
+}
+
+.question-number {
+    color: var(--accent);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.quiz-question {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    color: var(--dark);
+    font-weight: bold;
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    height: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), #4fc3f7);
+    border-radius: 10px;
+    width: 0%;
+    transition: width 0.5s ease;
+}
+
+.result-section {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.personalized-plan {
+    background-color: #e3f2fd;
+    border-left: 5px solid var(--accent);
+    padding: 20px;
+    margin: 30px 0;
+    text-align: left;
+    border-radius: 0 8px 8px 0;
+}
+
+.testimonials {
+    background-color: var(--light);
+    padding: 60px 0;
+}
+
+.testimonial-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.testimonial-author {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.offer {
+    background: linear-gradient(135deg, var(--primary), var(--dark));
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.price-box {
+    background-color: white;
+    color: var(--dark);
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.price-box::before {
+    content: 'OFERTA RELÂMPAGO';
+    position: absolute;
+    top: 15px;
+    right: -60px;
+    background-color: var(--secondary);
+    color: white;
+    padding: 5px 60px;
+    transform: rotate(45deg);
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.investment {
+    font-size: 1.3rem;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.bonus-list {
+    text-align: left;
+    margin: 25px 0;
+    padding-left: 20px;
+    list-style-type: none;
+}
+
+.bonus-list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.bonus-list li::before {
+    content: '✓';
+    color: var(--accent);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero {
+        height: auto;
+        padding: 100px 0;
+    }
+    
+    .btn-option {
+        padding: 10px 15px;
+        font-size: 1rem;
+    }
+    
+    .header-content {
+        flex-direction: column;
+    }
+    
+    .timer {
+        margin-top: 10px;
+    }
+}
